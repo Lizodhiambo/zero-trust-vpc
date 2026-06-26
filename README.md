@@ -94,7 +94,7 @@ of relying on IP ranges or implicit trust.
 
 \- \[x] Phase 3 — Strict security groups
 
-\- \[ ] Phase 4 — Python zero-trust validator
+\- \[x] Phase 4 — Python zero-trust validator
 
 
 
